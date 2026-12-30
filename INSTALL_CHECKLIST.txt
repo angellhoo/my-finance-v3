@@ -1,0 +1,12 @@
+MY FINANCE V3 PWA — CHECKLIST
+[ ] Buat Google Spreadsheet kosong
+[ ] Salin Code.gs ke Apps Script
+[ ] Buat HTML file bernama Index, salin Index.html
+[ ] Jalankan setup() sekali
+[ ] Set timezone Asia/Jakarta
+[ ] Deploy Web App: Execute as Me, access Only myself
+[ ] Salin URL /exec ke app-config.js
+[ ] Upload seluruh paket ke GitHub Pages / HTTPS hosting
+[ ] Buka URL PWA dan login Google
+[ ] Install di Android Chrome / Windows Chrome atau Edge
+[ ] Uji pemasukan, pengeluaran, transfer, dan laporan
